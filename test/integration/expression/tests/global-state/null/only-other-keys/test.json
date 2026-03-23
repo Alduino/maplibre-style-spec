@@ -1,0 +1,31 @@
+{
+    "expression": [
+        "number",
+        [
+            "global-state",
+            "x"
+        ]
+    ],
+    "inputs": [
+        [
+            {},
+            {}
+        ]
+    ],
+    "globalState": {
+        "y": null
+    },
+    "expected": {
+        "compiled": {
+            "result": "success",
+            "isFeatureConstant": true,
+            "isZoomConstant": true,
+            "type": "number"
+        },
+        "outputs": [
+            {
+                "error": "Expected value to be of type number, but found null instead."
+            }
+        ]
+    }
+}
